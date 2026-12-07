@@ -10,6 +10,10 @@ app.get('/about', (req, res) => {
   res.send('This is the about page');
 });
 
+app.get('/contact', (req, res) => {
+  res.send('You can contact me through my email.');
+});
+
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
